@@ -9,5 +9,5 @@ class CPUInfo:
     @staticmethod
     def instantiate(file):
         with open(file, 'r') as f:
-            cpus = [line.strip() for line in f.readlines()]
+            cpus = [line.strip() for line in f if line.strip()]
             return CPUInfo(cpus)

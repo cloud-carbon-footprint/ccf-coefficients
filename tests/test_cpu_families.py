@@ -24,3 +24,10 @@ def test_load_instances():
     assert 'Gold 6230R' in cpus_intel_cascadelake
     cpus_intel_coffeelake = ccfcoef.cpu_info.CPUInfo.instantiate(DATA_DIR.joinpath('intel-coffeelake.csv'))
     assert 'E-2246G' in cpus_intel_coffeelake
+
+
+def test_blank_lines_are_ignored(tmp_path):
+    """An empty name would match every server in the SPECpower results."""
+    cpus = tmp_path / 'cpus.csv'
+    cpus.write_text('EPYC 9965\n\n\n')
+    assert list(ccfcoef.cpu_info.CPUInfo.instantiate(cpus)) == ['EPYC 9965']
