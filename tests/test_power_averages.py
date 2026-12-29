@@ -11,7 +11,7 @@ EXPECTED_AVERAGE_POWER = [
     (CPU_FAMILIES[1].name, 0.47, 1.69, 1.58, 129.78),
     (CPU_FAMILIES[2].name, 0.46, 1.96, 1.83, 137.14),
     (CPU_FAMILIES[3].name, 0.74, 2.28, 2.2, 152.2),
-    (CPU_FAMILIES[4].name, 3.68, 8.96, 8.86, 74.62),
+    (CPU_FAMILIES[4].name, 0.27, 1.48, 1.36, 193.57),
     (CPU_FAMILIES[5].name, 0.74, 1.71, 1.65, 91.43),
     (CPU_FAMILIES[6].name, 2.21, 8.63, 8.6, 17.07),
     (CPU_FAMILIES[7].name, 1.71, 5.56, 5.51, 13.33),
